@@ -15,6 +15,45 @@ One Swift package with two products:
 Page templates built from the views are a separate package with no products,
 because templates are clone-only and never published.
 
+## Swift Package Manager
+
+Use the repository [root manifest](../../../Package.swift) for remote builds.
+In Xcode, choose **File → Add Package Dependencies**, enter
+`https://github.com/chorim/astryx-ios.git`, select **Branch** with `main`,
+and add **Astryx** to your app target. Swift 6.0, iOS 17 or macOS 14 are
+the minimum requirements. The first fetch includes the monorepo history.
+
+For a Swift package, add the dependency and reference the product in your
+target. This example assumes a source directory at `Sources/Example`.
+
+```swift
+// swift-tools-version: 6.0
+import PackageDescription
+
+let package = Package(
+  name: "Example",
+  platforms: [.iOS(.v17), .macOS(.v14)],
+  dependencies: [
+    .package(url: "https://github.com/chorim/astryx-ios.git", branch: "main")
+  ],
+  targets: [
+    .target(name: "Example", dependencies: [
+      .product(name: "Astryx", package: "astryx-ios")
+    ])
+  ]
+)
+```
+
+Use `import Astryx` for SwiftUI. It includes the localized resource bundle
+and re-exports the contracts. Clients that only need the contract types
+and logic host can select `AstryxNative` instead. To pin a build, use a
+specific revision or keep the app's Package.resolved in version control.
+
+The catalog and templates use the local manifest in this directory. Use
+one package location per app. Both manifests target the same sources.
+When changing products, platforms, resources or test targets, keep both
+manifests aligned and run `swift test` from the repository root and here.
+
 ## Layout
 
 ```text
@@ -365,8 +404,8 @@ mixed selection proposes true. The parent commits each change.
 In Xcode, add the local package at packages/native/apple to an iOS 17+
 app, link the Astryx product and import Astryx. SwiftPM includes its resource
 bundle. When migrating, qualify system stacks as SwiftUI.HStack and
-SwiftUI.VStack. Existing Button initializers stay unchanged. Keep using the
-local package until a distribution path and a Swift release tag are chosen.
+SwiftUI.VStack. Existing Button initializers stay unchanged. For remote use, follow the
+branch-based installation instructions above.
 The native package manifest in packages/native/package.json currently says
 0.1.0 and canary only. That number does not identify a stable Swift release.
 Preserve the repository [MIT notice](../../../LICENSE) and source attribution

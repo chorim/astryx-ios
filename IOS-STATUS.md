@@ -2,6 +2,10 @@
 
 **2026-12-16 · P0–P4 완료 · P5 1·2차 완료 · 3차 보류**
 
+## SwiftPM 연동
+
+Xcode의 File → Add Package Dependencies에서 `https://github.com/chorim/astryx-ios.git`를 입력하고 Branch에 `main`을 지정한다. 앱 타깃에 Astryx를 추가한 뒤 `import Astryx`를 사용한다. 계약과 로직 호스트만 필요한 경우 AstryxNative를 선택한다. [패키지 안내](packages/native/apple/README.md)에 매니페스트 예제가 있다.
+
 ## 카탈로그 실행
 
 입력 분류에서 체크박스 목록과 항목을 연다. 전체 선택과 항목별 선택, 잠금과 오류 해소를 확인할 수 있다. 상태 분류의 빈 상태에서 검색과 첫 사용 예제를, 로딩 윤곽에서 프로필·목록·카드와 동작 줄이기를 확인한다.
@@ -166,3 +170,6 @@ xcodebuild test-without-building -scheme AstryxNative-Package \
 - 남은 범위 · 152개 중 직접 구현 30개, 시스템 조합 53개, 내부 보조 기능 44개, 보류 25개다. 다음 후보는 RadioList, RadioListItem, SegmentedControl, SegmentedControlItem이다.
 - P5 3차 시작 · 기준 커밋 9f8959a35와 코어 명세를 확인했다. 단일 선택 그룹과 항목 4개를 SwiftUI로 구현한다. Apple 생성 계약은 없다.
 - 작업 전환 · 요청에 따라 P5 3차는 명세 확인 단계에서 보류했다. RadioList·RadioListItem·SegmentedControl·SegmentedControlItem은 미구현이다. 27개 카탈로그와 테스트를 먼저 저장하고 저장소 루트에서 SwiftPM을 지원한다.
+- SwiftPM · 27개 카탈로그 작업본을 c1e9c05cd로 main에 푸시했다. 별도 배포 저장소와 동기화할 필요 없이 현재 URL에서 패키지를 추가할 수 있도록 [루트 매니페스트](Package.swift)를 선택했다. 첫 다운로드에는 전체 저장소 이력이 포함된다.
+- SwiftPM 검증 · 경로를 정규화한 뒤 두 매니페스트의 플랫폼·제품·타깃·리소스 설정이 동일함을 확인했다. 소스와 현지화 리소스는 기존 패키지와 공유한다.
+- SwiftPM 루트 테스트 · macOS에서 swift test 288개 통과. 버전 태그를 추가하지 않고 main 브랜치와 리비전 지정 방식을 문서화했다.

@@ -110,3 +110,7 @@ apps/storybook/.storybook/lab-readiness/
 # PR browser accessibility runner output (pnpm test:a11y-contract:pr)
 /pr-a11y-evidence/
 /pr-a11y-output/
+
+# SwiftPM build products and local workspace state at the repository root.
+/.build/
+/.swiftpm/

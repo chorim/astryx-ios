@@ -22,6 +22,15 @@ An open source design system that's fully customizable and built for how we buil
 
 </div>
 
+## Swift Package Manager
+
+For iOS 17+ or macOS 14+, use a Swift 6 toolchain. In Xcode, choose
+**File → Add Package Dependencies**, enter
+`https://github.com/chorim/astryx-ios.git`, choose **Branch** and enter
+`main`. Add the **Astryx** product to your app target and use `import Astryx`.
+The [Apple package guide](packages/native/apple/README.md#swift-package-manager)
+includes a Swift manifest example and local development instructions.
+
 ## Overview
 
 Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day.
