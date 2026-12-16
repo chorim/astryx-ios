@@ -59,8 +59,8 @@ struct LoginTemplateContent: View {
   @Environment(\.astryx) private var astryx
 
   var body: some View {
-    VStack(spacing: astryx.tokens.space.s4) {
-      VStack(spacing: astryx.tokens.space.s2) {
+    SwiftUI.VStack(spacing: astryx.tokens.space.s4) {
+      SwiftUI.VStack(spacing: astryx.tokens.space.s2) {
         Image(systemName: "cube")
           .font(.system(size: astryx.tokens.font.size.s2xl * astryx.textScale))
           .foregroundStyle(astryx.tokens.color.iconPrimary)
@@ -69,8 +69,8 @@ struct LoginTemplateContent: View {
       }
 
       Card(padding: .v8) {
-        VStack(alignment: .leading, spacing: astryx.tokens.space.s4) {
-          VStack(spacing: astryx.tokens.space.s1) {
+        SwiftUI.VStack(alignment: .leading, spacing: astryx.tokens.space.s4) {
+          SwiftUI.VStack(spacing: astryx.tokens.space.s1) {
             Heading("Sign in", level: .v2)
             Text("Enter your credentials to continue", size: .sm, color: .secondary)
           }

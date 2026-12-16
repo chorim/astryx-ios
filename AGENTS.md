@@ -256,3 +256,10 @@ RULE: always run astryx component <Name> --dense before modifying a component
 RULE: after @astryxdesign/core bump, always run astryx upgrade --from <old version> --apply
 
 <!-- ASTRYX-CLI:END -->
+
+## iOS SwiftUI work
+
+For iOS design system work, read [IOS-STATUS.md](IOS-STATUS.md) first, then
+[IOS-PLAN.md](IOS-PLAN.md) and [IOS-COVERAGE.tsv](IOS-COVERAGE.tsv). Verify
+the checkout against the recorded baseline. Update the status and affected
+coverage rows after each milestone, including verification and the next task.

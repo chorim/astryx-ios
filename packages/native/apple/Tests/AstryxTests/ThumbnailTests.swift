@@ -33,9 +33,9 @@ import Testing
   #expect(Thumbnail(alt: "Beach at sunset", label: "beach.jpg").accessibleName == "beach.jpg — Beach at sunset")
   #expect(Thumbnail(label: "beach.jpg").accessibleName == "beach.jpg")
   #expect(Thumbnail(alt: "Beach at sunset").accessibleName == "Beach at sunset")
-  #expect(Thumbnail().accessibleName == "Thumbnail")
-  #expect(Thumbnail(label: "beach.jpg").openLabel == "Open beach.jpg")
-  #expect(Thumbnail(label: "beach.jpg").removeLabel == "Remove beach.jpg")
+  #expect(Thumbnail().accessibleName == ExpectedSpeech.thumbnail.text())
+  #expect(Thumbnail(label: "beach.jpg").openLabel == ExpectedSpeech.open.text())
+  #expect(Thumbnail(label: "beach.jpg").removeLabel == ExpectedSpeech.remove.text())
 }
 
 @MainActor
@@ -176,7 +176,7 @@ import Testing
 @MainActor
 @Test func aHiddenThumbnailDrawsNothing() {
   let hidden = Pixels(
-    HStack(spacing: 0) {
+    SwiftUI.HStack(spacing: 0) {
       Color.clear.frame(width: 1, height: 1)
       Thumbnail(ThumbnailProps(base: AstryxBaseProps(isHidden: true)))
     }.fixedSize()

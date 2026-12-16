@@ -33,6 +33,7 @@ public struct Card<Content: View>: View {
     // The border sits inside the padding, so the content's inset is the
     // padding step, as in core.
     SwiftUI.VStack(alignment: .leading, spacing: 0) { content }
+      .environment(\.astryxDividerInset, padding)
       .padding(padding)
       .frame(maxWidth: .infinity, alignment: .leading)
       .background(shape.fill(Self.ground(variant, astryx.tokens.color)))

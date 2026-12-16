@@ -33,6 +33,18 @@ apple/
 │   │   ├── Text/          # Text
 │   │   ├── Heading/       # Heading
 │   │   ├── Button/        # Button
+│   │   ├── AlertDialog/   # Native confirmation
+│   │   ├── BottomSheet/   # Controlled sheet
+│   │   ├── CheckboxInput/ # Tri-state selection
+│   │   ├── CheckboxList/  # Controlled or independent checkboxes
+│   │   ├── CheckboxListItem/ # Checkbox row with trailing content
+│   │   ├── EmptyState/    # Empty results and next actions
+│   │   ├── Skeleton/      # Decorative loading shapes
+│   │   ├── IconButton/    # Icon-only action
+│   │   ├── HStack/        # Horizontal layout
+│   │   ├── VStack/        # Vertical layout
+│   │   ├── Switch/        # Controlled Toggle
+│   │   ├── Selector/      # Single selection
 │   │   ├── TextInput/     # TextInput
 │   │   ├── Thumbnail/     # Thumbnail
 │   │   ├── Card/          # Card
@@ -41,7 +53,7 @@ apple/
 │       └── Generated/     # generated; do not edit
 ├── Tests/
 │   ├── AstryxTests/
-│   ├── AstryxScreenshotTests/ # draws six components' key states on the iOS Simulator
+│   ├── AstryxScreenshotTests/ # draws nineteen components' key states on the iOS Simulator
 │   └── AstryxNativeTests/
 └── Templates/             # page templates to copy; its own package, never published
     ├── Package.swift      # no products; compiles and tests the templates
@@ -218,7 +230,7 @@ component's key states to `Tests/AstryxScreenshotTests/ScreenshotTests.swift`.
 
 ## Screenshots
 
-`Tests/AstryxScreenshotTests/` draws Button, TextInput, Text, Heading, Card and
+`Tests/AstryxScreenshotTests/` draws CheckboxList, CheckboxListItem, EmptyState, Skeleton, IconButton, CheckboxInput, HStack, VStack, Switch, Selector, Badge, Divider, ProgressBar, Button, TextInput, Text, Heading, Card and
 Banner in their key states, in
 light and dark, on the iOS Simulator, and Card also with Increase Contrast on
 and at the largest text size; each state must draw something over the body
@@ -228,6 +240,198 @@ CI uploads them as the `native-screenshots-<head sha>` artifact of the
 `apple/<Component>/<state>-<light|dark>.png`. To write them locally, run the
 tests on an iOS Simulator with `TEST_RUNNER_ASTRYX_SCREENSHOT_DIR` set to a
 directory.
+
+## Status and layout examples
+
+Open [AstryxCatalog](Catalog/AstryxCatalog.xcodeproj) to explore the controls.
+The views below also accept generated props and render through AstryxNodeView.
+
+    Badge(variant: .success, label: "Synced")
+    Astryx.Divider(label: "or", variant: .strong, isFullBleed: true)
+    ProgressBar(label: "Sync", value: 72, max: 100, hasValueLabel: true,
+                marks: [.init(value: 50, label: "Halfway")])
+
+- Badge uses a single line and retains the full name when truncated.
+- Use SwiftUI.Divider for the system separator. Astryx.Divider hides an empty
+  caption and keeps "0". Full bleed offsets the nearest Astryx Card padding
+  along the rule axis. Supply a bounded height for vertical separators.
+- ProgressBar defaults to 0 of 100. Nonfinite input and nonpositive totals
+  resolve to zero progress. Finite values and targets clamp to the track.
+  Nonfinite targets are omitted. An indeterminate task hides values and marks.
+  Reduce Motion replaces travel with a pulse. The reducedMotion() modifier
+  previews this without turning off a device preference.
+- Scope follows the generated Apple contracts. Web-only rich badge content
+  and custom value formatter callbacks are outside those contracts.
+
+## Selection lists and placeholders
+
+These views are available in SwiftUI. There are no generated wire contracts
+for them. This example shows all four in one preview.
+
+```swift
+import Astryx
+
+struct ChannelSettings: View {
+  @State private var selected = ["mail"]
+
+  var body: some View {
+    SwiftUI.VStack(spacing: 16) {
+      CheckboxList(label: "알림 수신 방법", items: [
+        CheckboxListItem(label: "이메일", value: "mail"),
+        CheckboxListItem(label: "문자", value: "sms")
+      ], value: selected, hasDividers: true) { selected = $0 }
+      EmptyState(title: "등록된 일정이 없어요", description: "새 일정을 추가해 보세요.", icon: "calendar")
+      Skeleton(width: 160, height: 20, radius: .rounded)
+    }.padding()
+  }
+}
+```
+
+- With a selection array, use a distinct string value for each row. A row
+  without a key is disabled. New selections append to the array, removals
+  preserve the order of other keys, and the owner commits the result.
+  For asynchronous saves, the owner tracks pending keys and passes isLoading
+  to each affected item. The Swift API uses synchronous change callbacks.
+- Without a selection array, set isChecked and onCheck on each item. A tap
+  on an indeterminate item proposes true. Use endContent for a badge or an
+  independent action. The catalog computes its select-all state from the
+  three selected channel keys.
+- EmptyState presents the title as a heading. Supply an optional description,
+  decorative icon and trailing actions builder. Compact mode and accessibility
+  text sizes stack the actions. For a dynamic search, the host owns any
+  announcements to assistive technology.
+- Skeleton uses points for fixed dimensions and the proposed size otherwise.
+  Give flexible shapes finite bounds. Set index for a staggered pulse.
+  The Swift theme has no duration token, so each direction uses the core
+  default of 550 ms. The system Reduce Motion setting always wins.
+  Shapes ignore hits and stay hidden from VoiceOver. Label the loading
+  region once on its parent.
+
+## Compact actions, checkboxes and modal presentations
+
+These four SwiftUI views have no generated wire contracts. Use them from
+Swift code. Unknown wire nodes keep the standard placeholder. The catalog
+UI tests exercise the modal windows separately from package screenshots.
+
+    import Astryx
+
+    struct SelectionActions: View {
+      @State private var selection: CheckboxInput.Value = .indeterminate
+      @State private var showingFilters = false
+      @State private var confirming = false
+
+      var body: some View {
+        Astryx.HStack(gap: .v3, vAlign: .center) {
+          IconButton(label: "Filter", icon: "search") { showingFilters = true }
+          CheckboxInput(label: "Select all", value: selection) {
+            selection = .init($0)
+          }
+          Astryx.Button(label: "Clear") { confirming = true }
+        }
+        .background {
+          AlertDialog(isOpen: confirming, onOpenChange: { confirming = $0 },
+                      title: "Clear selection?", description: "All items will be deselected.",
+                      actionLabel: "Clear") {
+            selection = false
+            confirming = false
+          }
+          BottomSheet(isOpen: showingFilters, onOpenChange: { showingFilters = $0 },
+                      label: "Filters", height: .hug) {
+            Astryx.Button(label: "Done") { showingFilters = false }
+          }
+        }
+      }
+    }
+
+Keep both presenters mounted. The system controls alert layout and dismisses
+on activation. Set the owner's flag to false in onAction. Cancellation calls
+onOpenChange(false). While busy the confirmation label changes to the loading
+message and cancellation remains available. The native alert uses system
+button roles and does not implement inline HTML or fixed-width rendering.
+
+A sheet with purpose .info allows interactive dismissal. A .form requires
+an explicit close or submit. For .required, provide an explicit completion
+action in the content. On iOS, .hug measures content, .capped offers medium
+and large detents, and .tall uses large. The OS manages the scrim and drag
+behavior. Keep draft form values separate until the user applies them.
+
+IconButton requires a meaningful accessible label. It reuses Button's tap
+target and loading guard. CheckboxInput accepts .checked, .unchecked and
+.indeterminate. Wrap an existing Bool in .init(value). The first tap on a
+mixed selection proposes true. The parent commits each change.
+
+### Local integration and migration
+
+In Xcode, add the local package at packages/native/apple to an iOS 17+
+app, link the Astryx product and import Astryx. SwiftPM includes its resource
+bundle. When migrating, qualify system stacks as SwiftUI.HStack and
+SwiftUI.VStack. Existing Button initializers stay unchanged. Keep using the
+local package until a distribution path and a Swift release tag are chosen.
+The native package manifest in packages/native/package.json currently says
+0.1.0 and canary only. That number does not identify a stable Swift release.
+Preserve the repository [MIT notice](../../../LICENSE) and source attribution
+when redistributing the package.
+
+## Stacks
+
+Qualify Astryx.HStack and Astryx.VStack when importing both modules.
+Use SwiftUI.HStack and SwiftUI.VStack for the system stacks.
+
+    Astryx.VStack(gap: .v3, padding: .v4, hAlign: .start) {
+      Heading("Design review", level: .v3)
+      Astryx.HStack(gap: .v2, vAlign: .center, wrap: .wrap) {
+        Badge(variant: .purple, label: "Design")
+        Astryx.Text("Thursday at 2 PM")
+      }
+    }
+
+- Gap and padding use theme space steps and default to zero. Edge values
+  override axis values, which override padding. Inline edges follow RTL.
+- Stacks use the available finite space for alignment. A row uses hAlign
+  for the main axis and a column uses vAlign. Explicit axis names override
+  justify and align. Defaults are start on the main axis and stretch across it.
+- The default is a single line. Wrap and wrapReverse need a finite width
+  for rows or height for columns. isScrollable scrolls on the main axis
+  for one line and across lines for wrapped content.
+- Supply SwiftUI children in the builder. AstryxNodeView renders wire
+  children in source order with their original keys, including unsupported placeholders.
+
+## Settings controls
+
+The catalog settings sheet uses Switch for example visibility and Selector
+for appearance and type size. The parent owns each value. Run this example
+inside an Astryx-themed view.
+
+    import Astryx
+
+    struct SettingsExample: View {
+      @State private var enabled = true
+      @State private var team: String?
+
+      var body: some View {
+        SwiftUI.VStack {
+          Switch(label: "Notifications", value: enabled, onChange: { enabled = $0 })
+          Astryx.Selector(label: "Team",
+            options: [.init(value: "design", label: "Design"), .init(value: "ios", label: "iOS")],
+            value: team, onChange: { team = $0 }, hasClear: true, hasSearch: true)
+        }
+      }
+    }
+
+- Use Astryx.Selector to avoid ambiguity with the Objective-C selector type.
+  Option values are stable identities. The first duplicate wins. Selecting
+  the current value or a disabled option emits no change.
+- The labeled initializer reports a cleared selection as nil. The generated
+  SelectorProps callback takes a String, so pass a separate onClear closure
+  when using that initializer. The wire event carries JSON null. An empty
+  string remains a valid option value.
+- A disabled, busy or unobserved control rejects edits. Selector also supports
+  read-only display. A visually hidden label remains available to VoiceOver.
+- Search uses a sheet. Return selects the first enabled match and Escape
+  dismisses the sheet. Plain selection uses the system menu. SwiftUI manages
+  menu placement, switch geometry and keyboard focus. The loading indicator
+  is adjacent to the switch. Provide localized placeholder and searchPlaceholder
+  strings when supporting additional languages beyond Korean and English.
 
 ## Not here yet
 

@@ -13,7 +13,7 @@ import Testing
   let loading = Astryx.Button(label: "Save", isLoading: true) { presses += 1 }
   loading.activate()
   #expect(presses == 0)
-  #expect(loading.loadingValue == "Loading")
+  #expect(loading.loadingValue == ExpectedSpeech.loading.text())
 
   let ready = Astryx.Button(label: "Save") { presses += 1 }
   ready.activate()

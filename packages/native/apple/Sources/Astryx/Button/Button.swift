@@ -9,6 +9,12 @@
 /// place of its own fill, keeping its variant's meaning.
 public struct Button: View {
   public let props: ButtonProps
+  private var glyph: IconName?
+
+  init(_ props: ButtonProps, glyph: IconName) {
+    self.init(props)
+    self.glyph = glyph
+  }
   @Environment(\.astryx) private var astryx
   @Environment(\.astryxFloating) private var isFloating
   @Environment(\.accessibilityReduceTransparency) private var reducesTransparency
@@ -155,8 +161,13 @@ public struct Button: View {
   private var content: some View {
     // The label keeps its place while loading so the width holds; the
     // spinner draws over it.
-    SwiftUI.Text(props.label)
-      .lineLimit(1)
+    Group {
+      if let glyph {
+        Icon(glyph, size: IconSize(rawValue: (props.size ?? .md).rawValue))
+      } else {
+        SwiftUI.Text(props.label).lineLimit(1)
+      }
+    }
       .opacity(isLoading ? 0 : 1)
       .overlay {
         if isLoading {
@@ -205,6 +216,7 @@ public struct Button: View {
       foreground: foreground,
       background: background,
       shadow: shadow,
+      square: glyph != nil,
       isDimmed: isDisabled,
       surface: surface
     )
@@ -305,6 +317,7 @@ struct AstryxButtonStyle: ButtonStyle {
   let foreground: Color
   let background: Color
   let shadow: [ShadowLayer]
+  var square = false
   /// Draws the disabled look for a disabled Button that keeps its focus stop.
   var isDimmed = false
   /// What draws behind the label: the token look unless the Button sits in
@@ -346,7 +359,8 @@ struct AstryxButtonStyle: ButtonStyle {
     return configuration.label
       .font(astryx.font(TypeStyle(font.label, families: font.family.body)))
       .foregroundStyle(color ?? foreground)
-      .padding(.horizontal, padded ? astryx.tokens.space.s3 : 0)
+      .padding(.horizontal, padded && !square ? astryx.tokens.space.s3 : 0)
+      .frame(width: square && padded ? height * min(astryx.textScale, 1.4) : nil)
       .frame(maxWidth: fillsWidth ? .infinity : nil, minHeight: height * min(astryx.textScale, 1.4))
   }
 

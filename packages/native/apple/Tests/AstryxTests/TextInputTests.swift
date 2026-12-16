@@ -40,8 +40,8 @@ import Testing
 @MainActor
 @Test func theFieldIsNamedByItsLabelAndItsNote() {
   #expect(Astryx.TextInput(label: "Email", value: "").accessibilityName == "Email")
-  #expect(Astryx.TextInput(label: "Email", value: "", isRequired: true).accessibilityName == "Email, Required")
-  #expect(Astryx.TextInput(label: "Email", value: "", isOptional: true).accessibilityName == "Email, Optional")
+  #expect(Astryx.TextInput(label: "Email", value: "", isRequired: true).accessibilityName == "Email, " + ExpectedSpeech.required.text())
+  #expect(Astryx.TextInput(label: "Email", value: "", isOptional: true).accessibilityName == "Email, " + ExpectedSpeech.optional.text())
   // A hidden label still names the field.
   #expect(Astryx.TextInput(label: "Search", value: "", isLabelHidden: true).accessibilityName == "Search")
 }
@@ -88,8 +88,8 @@ import Testing
 
 @MainActor
 @Test func theClearButtonNamesItsField() {
-  #expect(AstryxStrings.clearLabel("Email") == "Clear Email")
-  #expect(AstryxStrings.statusButton(.error) == "Error details")
+  #expect(AstryxStrings.clearLabel("Email") == ExpectedSpeech.clear.text())
+  #expect(AstryxStrings.statusButton(.error) == ExpectedSpeech.error.text())
 }
 
 @MainActor

@@ -15,6 +15,19 @@ public struct AstryxNodeView: View {
 
   public var body: some View {
     switch node {
+    case .hStack(let row):
+      HStack(row.viewProps(send: send)) {
+        AstryxNodeList(nodes: row.props.children ?? [], send: send)
+      }
+    case .vStack(let column):
+      VStack(column.viewProps(send: send)) {
+        AstryxNodeList(nodes: column.props.children ?? [], send: send)
+      }
+    case .switch(let item): Switch(item.viewProps(send: send))
+    case .selector(let item): Selector(node: item, send: send)
+    case .badge(let badge): Badge(badge.viewProps(send: send))
+    case .divider(let divider): Divider(divider.viewProps(send: send))
+    case .progressBar(let bar): ProgressBar(bar.viewProps(send: send))
     case .button(let button): Button(button.viewProps(send: send))
     case .text(let text): Text(text.viewProps(send: send))
     case .heading(let heading): Heading(heading.viewProps(send: send))

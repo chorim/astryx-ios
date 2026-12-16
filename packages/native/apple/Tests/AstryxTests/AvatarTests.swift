@@ -198,7 +198,7 @@ import Testing
 @MainActor
 @Test func aHiddenAvatarDrawsNothing() {
   let hidden = Pixels(
-    HStack(spacing: 0) {
+    SwiftUI.HStack(spacing: 0) {
       Color.clear.frame(width: 1, height: 1)
       Avatar(AvatarProps(name: "Ada", base: AstryxBaseProps(isHidden: true)))
     }.fixedSize()

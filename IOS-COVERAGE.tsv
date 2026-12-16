@@ -1,0 +1,180 @@
+component	webImport	swiftView	generatedContract	wireRendered	swiftSpec	phase	next	catalog	strategy	reason
+AlertDialog	@astryxdesign/core/AlertDialog	packages/native/apple/Sources/Astryx/AlertDialog/AlertDialog.swift	-	no	-	P5	실기기 VoiceOver 및 생성 계약 검토	sample.AlertDialog	시스템 조합	삭제 확인을 시스템 alert에 연결해 취소 역할과 포커스 복귀 활용
+AppShell	@astryxdesign/core/AppShell	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	NavigationStack·NavigationSplitView와 안전 영역으로 화면 구성
+AspectRatio	@astryxdesign/core/AspectRatio	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	SwiftUI 레이아웃·Grid·ScrollView·Form으로 배치 및 스크롤 처리
+Avatar	@astryxdesign/core/Avatar	packages/native/apple/Sources/Astryx/Avatar/Avatar.swift	packages/native/apple/Sources/AstryxNative/Generated/Avatar.swift	yes	docs/specs/components/Avatar/Avatar.swift.spec.md	P1	실기기 VoiceOver·웹 시각 비교	sample.Avatar	-	-
+AvatarGroup	@astryxdesign/core/AvatarGroup	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	참여자 목록에서 겹침과 초과 인원 배지 규칙 필요
+AvatarGroupOverflow	@astryxdesign/core/AvatarGroup	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	참여자 목록에서 겹침과 초과 인원 배지 규칙 필요
+AvatarStatusDot	@astryxdesign/core/Avatar	packages/native/apple/Sources/Astryx/Avatar/AvatarStatusDot.swift	packages/native/apple/Sources/AstryxNative/Generated/AvatarStatusDot.swift	yes	docs/specs/components/Avatar/AvatarStatusDot.swift.spec.md	P1	실기기 VoiceOver·웹 시각 비교	sample.AvatarStatusDot	-	-
+Badge	@astryxdesign/core/Badge	packages/native/apple/Sources/Astryx/Badge/Badge.swift	packages/native/apple/Sources/AstryxNative/Generated/Badge.swift	yes	-	P2	실기기 VoiceOver·웹 시각 비교	sample.Badge	-	-
+Banner	@astryxdesign/core/Banner	packages/native/apple/Sources/Astryx/Banner/Banner.swift	-	no	-	P1	수기 API 유지 여부와 계약 추가 검토	sample.Banner	-	-
+BaseTypeahead	@astryxdesign/core/Typeahead	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	검색 제어와 옵션 행을 선택 컴포넌트 내부에서 관리
+Blockquote	@astryxdesign/core/Blockquote	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	본문의 인용·코드·시간 표기 서체와 여백 적용
+BottomSheet	@astryxdesign/core/BottomSheet	packages/native/apple/Sources/Astryx/BottomSheet/BottomSheet.swift	-	no	-	P5	실기기 VoiceOver 및 생성 계약 검토	sample.BottomSheet	시스템 조합	필터와 상세 보기에 sheet 높이 단계 및 드래그 닫기 사용
+BottomSheetSwitcher	@astryxdesign/core/BottomSheet	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	호스트가 전환·제목·배경 레이어의 수명 주기 소유
+BreadcrumbItem	@astryxdesign/core/Breadcrumbs	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 탐색 뷰의 경로 및 선택 상태에 의존하는 하위 요소
+Breadcrumbs	@astryxdesign/core/Breadcrumbs	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	포인터·넓은 화면 중심 패턴으로 iPad 전용 수요 확인 후 결정
+Button	@astryxdesign/core/Button	packages/native/apple/Sources/Astryx/Button/Button.swift	packages/native/apple/Sources/AstryxNative/Generated/Button.swift	yes	docs/specs/components/Button/Button.swift.spec.md	P1	실기기 VoiceOver·웹 시각 비교	sample.Button	-	-
+ButtonGroup	@astryxdesign/core/ButtonGroup	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	인접 조작부의 크기·테두리·선택 토큰 공유
+Calendar	@astryxdesign/core/Calendar	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	DatePicker 조합으로 로케일과 날짜 범위 제한 처리
+Card	@astryxdesign/core/Card	packages/native/apple/Sources/Astryx/Card/Card.swift	packages/native/apple/Sources/AstryxNative/Generated/Card.swift	yes	-	P1	실기기 VoiceOver·웹 시각 비교	sample.Card	-	-
+Carousel	@astryxdesign/core/Carousel	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	TabView의 탭과 페이지 전환 및 선택 바인딩 활용
+Center	@astryxdesign/core/Center	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	SwiftUI 레이아웃·Grid·ScrollView·Form으로 배치 및 스크롤 처리
+ChatComposer	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 전송·첨부·음성 입력 정책을 정한 뒤 설계
+ChatComposerDrawer	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 전송·첨부·음성 입력 정책을 정한 뒤 설계
+ChatComposerInput	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 전송·첨부·음성 입력 정책을 정한 뒤 설계
+ChatDictationButton	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 전송·첨부·음성 입력 정책을 정한 뒤 설계
+ChatLayout	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 메시지 모델과 스트리밍·스크롤 요구 확정 필요
+ChatLayoutScrollButton	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 메시지 모델과 스트리밍·스크롤 요구 확정 필요
+ChatMessage	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 메시지 모델과 스트리밍·스크롤 요구 확정 필요
+ChatMessageBubble	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 메시지 모델과 스트리밍·스크롤 요구 확정 필요
+ChatMessageList	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 메시지 모델과 스트리밍·스크롤 요구 확정 필요
+ChatMessageMetadata	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 메시지 모델과 스트리밍·스크롤 요구 확정 필요
+ChatSendButton	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 전송·첨부·음성 입력 정책을 정한 뒤 설계
+ChatSystemMessage	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 메시지 모델과 스트리밍·스크롤 요구 확정 필요
+ChatTokenizedText	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 메시지 모델과 스트리밍·스크롤 요구 확정 필요
+ChatToolCalls	@astryxdesign/core/Chat	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	채팅 메시지 모델과 스트리밍·스크롤 요구 확정 필요
+CheckboxInput	@astryxdesign/core/CheckboxInput	packages/native/apple/Sources/Astryx/CheckboxInput/CheckboxInput.swift	-	no	-	P5	실기기 VoiceOver 및 생성 계약 검토	sample.CheckboxInput	직접 구현	동의와 일괄 선택에 필요한 부분 선택·검증 상태를 통일
+CheckboxList	@astryxdesign/core/CheckboxList	packages/native/apple/Sources/Astryx/CheckboxList/CheckboxList.swift	-	no	-	P5	실기기 VoiceOver 및 생성 계약 검토	sample.CheckboxList	직접 구현	선택 목록의 단일·복수 선택과 상태 표시 통일
+CheckboxListItem	@astryxdesign/core/CheckboxList	packages/native/apple/Sources/Astryx/CheckboxListItem/CheckboxListItem.swift	-	no	-	P5	실기기 VoiceOver 및 생성 계약 검토	sample.CheckboxListItem	직접 구현	선택 목록의 단일·복수 선택과 상태 표시 통일
+Citation	@astryxdesign/core/Citation	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	인용 원본과 문서 주석 위치 모델 미정
+ClickableCard	@astryxdesign/core/ClickableCard	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	NavigationLink 또는 Link로 이동 역할과 활성화 처리
+Code	@astryxdesign/core/Code	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	본문의 인용·코드·시간 표기 서체와 여백 적용
+CodeBlock	@astryxdesign/core/CodeBlock	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	본문의 인용·코드·시간 표기 서체와 여백 적용
+Collapsible	@astryxdesign/core/Collapsible	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	DisclosureGroup·OutlineGroup으로 계층별 펼침 상태 관리
+CollapsibleGroup	@astryxdesign/core/Collapsible	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	DisclosureGroup·OutlineGroup으로 계층별 펼침 상태 관리
+CommandPalette	@astryxdesign/core/CommandPalette	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	명령 목록과 검색 데이터 공급자 계약 확정 필요
+CommandPaletteEmpty	@astryxdesign/core/CommandPalette	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	명령 팔레트의 검색·선택 상태를 공유하는 슬롯
+CommandPaletteFooter	@astryxdesign/core/CommandPalette	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	명령 팔레트의 검색·선택 상태를 공유하는 슬롯
+CommandPaletteGroup	@astryxdesign/core/CommandPalette	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	명령 팔레트의 검색·선택 상태를 공유하는 슬롯
+CommandPaletteInput	@astryxdesign/core/CommandPalette	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	명령 팔레트의 검색·선택 상태를 공유하는 슬롯
+CommandPaletteItem	@astryxdesign/core/CommandPalette	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	명령 팔레트의 검색·선택 상태를 공유하는 슬롯
+CommandPaletteList	@astryxdesign/core/CommandPalette	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	명령 팔레트의 검색·선택 상태를 공유하는 슬롯
+CommentPin	@astryxdesign/core/CommentPin	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	인용 원본과 문서 주석 위치 모델 미정
+ComplexSelector	@astryxdesign/core/ComplexSelector	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	복수 값 입력의 검색 결과와 선택 토큰 동기화 필요
+ContextMenu	@astryxdesign/core/ContextMenu	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	Menu·contextMenu로 기기별 동작 목록과 키보드 탐색 제공
+DateInput	@astryxdesign/core/DateInput	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	DatePicker 조합으로 로케일과 날짜 범위 제한 처리
+DateRangeInput	@astryxdesign/core/DateRangeInput	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	DatePicker 조합으로 로케일과 날짜 범위 제한 처리
+DateTimeInput	@astryxdesign/core/DateTimeInput	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	DatePicker 조합으로 로케일과 날짜 범위 제한 처리
+Dialog	@astryxdesign/core/Dialog	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	sheet·popover·fullScreenCover로 크기에 맞는 표시 방식 사용
+DialogHeader	@astryxdesign/core/Dialog	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	호스트가 전환·제목·배경 레이어의 수명 주기 소유
+Divider	@astryxdesign/core/Divider	packages/native/apple/Sources/Astryx/Divider/Divider.swift	packages/native/apple/Sources/AstryxNative/Generated/Divider.swift	yes	-	P2	실기기 VoiceOver·웹 시각 비교	sample.Divider	-	-
+Drawer	@astryxdesign/core/Drawer	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	sheet·popover·fullScreenCover로 크기에 맞는 표시 방식 사용
+DrawerHeader	@astryxdesign/core/Drawer	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	호스트가 전환·제목·배경 레이어의 수명 주기 소유
+DropdownMenu	@astryxdesign/core/DropdownMenu	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	Menu·contextMenu로 기기별 동작 목록과 키보드 탐색 제공
+DropdownMenuCheckboxItem	@astryxdesign/core/DropdownMenu	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Menu 빌더에서 행 역할과 선택 그룹 구성
+DropdownMenuDivider	@astryxdesign/core/DropdownMenu	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Menu 빌더에서 행 역할과 선택 그룹 구성
+DropdownMenuGroup	@astryxdesign/core/DropdownMenu	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Menu 빌더에서 행 역할과 선택 그룹 구성
+DropdownMenuItem	@astryxdesign/core/DropdownMenu	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Menu 빌더에서 행 역할과 선택 그룹 구성
+DropdownMenuRadioGroup	@astryxdesign/core/DropdownMenu	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Menu 빌더에서 행 역할과 선택 그룹 구성
+DropdownMenuRadioItem	@astryxdesign/core/DropdownMenu	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Menu 빌더에서 행 역할과 선택 그룹 구성
+DropdownMenuSubMenu	@astryxdesign/core/DropdownMenu	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Menu 빌더에서 행 역할과 선택 그룹 구성
+EmptyState	@astryxdesign/core/EmptyState	packages/native/apple/Sources/Astryx/EmptyState/EmptyState.swift	-	no	-	P5	실기기 VoiceOver 및 생성 계약 검토	sample.EmptyState	직접 구현	빈 화면·로딩·상태 피드백의 색상과 모션 규칙 통일
+Field	@astryxdesign/core/Field	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	상세 정보와 양식의 라벨·보조 문구·오류 표시 재사용
+FieldLabel	@astryxdesign/core/Field	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	상세 정보와 양식의 라벨·보조 문구·오류 표시 재사용
+FieldStatus	@astryxdesign/core/FieldStatus	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	상세 정보와 양식의 라벨·보조 문구·오류 표시 재사용
+FileInput	@astryxdesign/core/FileInput	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	fileImporter로 시스템 파일 선택기 연결
+FormLayout	@astryxdesign/core/FormLayout	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	SwiftUI 레이아웃·Grid·ScrollView·Form으로 배치 및 스크롤 처리
+Grid	@astryxdesign/core/Grid	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	SwiftUI 레이아웃·Grid·ScrollView·Form으로 배치 및 스크롤 처리
+GridSpan	@astryxdesign/core/Grid	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	부모 레이아웃의 열 범위 또는 Picker 태그로 표현
+Heading	@astryxdesign/core/Heading	packages/native/apple/Sources/Astryx/Heading/Heading.swift	packages/native/apple/Sources/AstryxNative/Generated/Heading.swift	yes	-	P1	실기기 VoiceOver·웹 시각 비교	sample.Heading	-	-
+HoverCard	@astryxdesign/core/HoverCard	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	포인터·넓은 화면 중심 패턴으로 iPad 전용 수요 확인 후 결정
+HStack	@astryxdesign/core/HStack	packages/native/apple/Sources/Astryx/HStack/HStack.swift	packages/native/apple/Sources/AstryxNative/Generated/HStack.swift	yes	-	P4	실기기 VoiceOver·웹 시각 비교	sample.HStack	-	-
+Icon	@astryxdesign/core/Icon	packages/native/apple/Sources/Astryx/Icon/Icon.swift	packages/native/apple/Sources/AstryxNative/Generated/Icon.swift	yes	docs/specs/components/Icon/Icon.swift.spec.md	P1	실기기 VoiceOver·웹 시각 비교	sample.Icon	-	-
+IconButton	@astryxdesign/core/IconButton	packages/native/apple/Sources/Astryx/IconButton/IconButton.swift	-	no	-	P5	실기기 VoiceOver 및 생성 계약 검토	sample.IconButton	직접 구현	도구 모음에서 아이콘 전용 동작과 로딩·접근성 이름을 통일
+InfoTip	@astryxdesign/core/InfoTip	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	sheet·popover·fullScreenCover로 크기에 맞는 표시 방식 사용
+InputGroup	@astryxdesign/core/InputGroup	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	인접 조작부의 크기·테두리·선택 토큰 공유
+InputGroupText	@astryxdesign/core/InputGroup	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	인접 조작부의 크기·테두리·선택 토큰 공유
+InternationalizationProvider	@astryxdesign/core/i18n	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	SwiftUI 환경의 locale과 기존 astryxTheme로 하위 화면 설정 전파
+Item	@astryxdesign/core/Item	packages/native/apple/Sources/Astryx/Item/Item.swift	packages/native/apple/Sources/AstryxNative/Generated/Item.swift	yes	docs/specs/components/Item/Item.swift.spec.md	P1	실기기 VoiceOver·웹 시각 비교	sample.Item	-	-
+Kbd	@astryxdesign/core/Kbd	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	포인터·넓은 화면 중심 패턴으로 iPad 전용 수요 확인 후 결정
+Layout	@astryxdesign/core/Layout	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	NavigationStack·NavigationSplitView와 안전 영역으로 화면 구성
+LayoutContent	@astryxdesign/core/Layout	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	NavigationStack·NavigationSplitView와 안전 영역으로 화면 구성
+LayoutFooter	@astryxdesign/core/Layout	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	NavigationStack·NavigationSplitView와 안전 영역으로 화면 구성
+LayoutHeader	@astryxdesign/core/Layout	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	NavigationStack·NavigationSplitView와 안전 영역으로 화면 구성
+LayoutPanel	@astryxdesign/core/Layout	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	NavigationStack·NavigationSplitView와 안전 영역으로 화면 구성
+Lightbox	@astryxdesign/core/Lightbox	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	sheet·popover·fullScreenCover로 크기에 맞는 표시 방식 사용
+Link	@astryxdesign/core/Link	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	NavigationLink 또는 Link로 이동 역할과 활성화 처리
+LinkProvider	@astryxdesign/core/Link	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	링크 열기 정책과 미디어 배색을 환경 값으로 주입
+List	@astryxdesign/core/List	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	List·Section·Table의 셀 재사용과 접근성 탐색 활용
+ListInput	@astryxdesign/core/ListInput	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	복수 값 입력의 검색 결과와 선택 토큰 동기화 필요
+ListItem	@astryxdesign/core/List	packages/native/apple/Sources/Astryx/List/ListItem.swift	packages/native/apple/Sources/AstryxNative/Generated/ListItem.swift	yes	docs/specs/components/List/ListItem.swift.spec.md	P1	실기기 VoiceOver·웹 시각 비교	sample.ListItem	-	-
+Markdown	@astryxdesign/core/Markdown	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	AttributedString으로 지원 범위 내의 서식 본문 렌더링
+MediaTheme	@astryxdesign/core/theme	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	링크 열기 정책과 미디어 배색을 환경 값으로 주입
+MetadataList	@astryxdesign/core/MetadataList	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	상세 정보와 양식의 라벨·보조 문구·오류 표시 재사용
+MetadataListItem	@astryxdesign/core/MetadataList	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	상세 정보와 양식의 라벨·보조 문구·오류 표시 재사용
+MobileNav	@astryxdesign/core/MobileNav	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	NavigationStack·NavigationSplitView와 안전 영역으로 화면 구성
+MoreMenu	@astryxdesign/core/MoreMenu	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	Menu·contextMenu로 기기별 동작 목록과 키보드 탐색 제공
+MultiSelector	@astryxdesign/core/MultiSelector	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	복수 값 입력의 검색 결과와 선택 토큰 동기화 필요
+NavIcon	@astryxdesign/core/NavIcon	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 탐색 뷰의 경로 및 선택 상태에 의존하는 하위 요소
+NumberInput	@astryxdesign/core/NumberInput	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	숫자 포맷 TextField 및 TextEditor로 키보드와 포커스 처리
+Outline	@astryxdesign/core/Outline	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	DisclosureGroup·OutlineGroup으로 계층별 펼침 상태 관리
+OverflowList	@astryxdesign/core/OverflowList	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	포인터·넓은 화면 중심 패턴으로 iPad 전용 수요 확인 후 결정
+Overlay	@astryxdesign/core/Overlay	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	호스트가 전환·제목·배경 레이어의 수명 주기 소유
+Pagination	@astryxdesign/core/Pagination	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	페이지 요청 및 양쪽 목록 간 이동이 필요한 업무 화면 미정
+Popover	@astryxdesign/core/Popover	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	sheet·popover·fullScreenCover로 크기에 맞는 표시 방식 사용
+PowerSearch	@astryxdesign/core/PowerSearch	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	명령 목록과 검색 데이터 공급자 계약 확정 필요
+ProgressBar	@astryxdesign/core/ProgressBar	packages/native/apple/Sources/Astryx/ProgressBar/ProgressBar.swift	packages/native/apple/Sources/AstryxNative/Generated/ProgressBar.swift	yes	-	P2	실기기 VoiceOver·웹 시각 비교	sample.ProgressBar	-	-
+RadioList	@astryxdesign/core/RadioList	-	-	no	-	P5	P5 3차 보류 · 명세 확인, 미구현	-	직접 구현	선택 목록의 단일·복수 선택과 상태 표시 통일
+RadioListItem	@astryxdesign/core/RadioList	-	-	no	-	P5	P5 3차 보류 · 명세 확인, 미구현	-	직접 구현	선택 목록의 단일·복수 선택과 상태 표시 통일
+ScrollableArea	@astryxdesign/core/ScrollableArea	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	SwiftUI 레이아웃·Grid·ScrollView·Form으로 배치 및 스크롤 처리
+Section	@astryxdesign/core/Section	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	List·Section·Table의 셀 재사용과 접근성 탐색 활용
+SegmentedControl	@astryxdesign/core/SegmentedControl	-	-	no	-	P5	P5 3차 보류 · 명세 확인, 미구현	-	시스템 조합	Picker·Slider·ProgressView·시간 Text로 값 변경과 시스템 동작 처리
+SegmentedControlItem	@astryxdesign/core/SegmentedControl	-	-	no	-	P5	P5 3차 보류 · 명세 확인, 미구현	-	내부 보조 기능	부모 레이아웃의 열 범위 또는 Picker 태그로 표현
+SelectableCard	@astryxdesign/core/SelectableCard	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	선택 목록의 단일·복수 선택과 상태 표시 통일
+SelectableCardGroup	@astryxdesign/core/SelectableCardGroup	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	선택 목록의 단일·복수 선택과 상태 표시 통일
+Selector	@astryxdesign/core/Selector	packages/native/apple/Sources/Astryx/Selector/Selector.swift	packages/native/apple/Sources/AstryxNative/Generated/Selector.swift	yes	-	P3	실기기 VoiceOver·외부 키보드 확인	sample.Selector	-	-
+SelectorOption	@astryxdesign/core/Selector	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	검색 제어와 옵션 행을 선택 컴포넌트 내부에서 관리
+SideNav	@astryxdesign/core/SideNav	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	NavigationStack·NavigationSplitView와 안전 영역으로 화면 구성
+SideNavCollapseButton	@astryxdesign/core/SideNav	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 탐색 뷰의 경로 및 선택 상태에 의존하는 하위 요소
+SideNavHeading	@astryxdesign/core/SideNav	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 탐색 뷰의 경로 및 선택 상태에 의존하는 하위 요소
+SideNavItem	@astryxdesign/core/SideNav	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 탐색 뷰의 경로 및 선택 상태에 의존하는 하위 요소
+SideNavSection	@astryxdesign/core/SideNav	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 탐색 뷰의 경로 및 선택 상태에 의존하는 하위 요소
+Skeleton	@astryxdesign/core/Skeleton	packages/native/apple/Sources/Astryx/Skeleton/Skeleton.swift	-	no	-	P5	실기기 VoiceOver 및 생성 계약 검토	sample.Skeleton	직접 구현	빈 화면·로딩·상태 피드백의 색상과 모션 규칙 통일
+Slider	@astryxdesign/core/Slider	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	Picker·Slider·ProgressView·시간 Text로 값 변경과 시스템 동작 처리
+Spinner	@astryxdesign/core/Spinner	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	Picker·Slider·ProgressView·시간 Text로 값 변경과 시스템 동작 처리
+Stack	@astryxdesign/core/Stack	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	SwiftUI 레이아웃·Grid·ScrollView·Form으로 배치 및 스크롤 처리
+StatusDot	@astryxdesign/core/StatusDot	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	빈 화면·로딩·상태 피드백의 색상과 모션 규칙 통일
+Step	@astryxdesign/core/Stepper	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	단계별 입력의 현재·완료·예정 표시 일관성 필요
+Stepper	@astryxdesign/core/Stepper	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	단계별 입력의 현재·완료·예정 표시 일관성 필요
+Switch	@astryxdesign/core/Switch	packages/native/apple/Sources/Astryx/Switch/Switch.swift	packages/native/apple/Sources/AstryxNative/Generated/Switch.swift	yes	-	P3	실기기 VoiceOver·외부 키보드 확인	sample.Switch	-	-
+Tab	@astryxdesign/core/TabList	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	TabView의 탭과 페이지 전환 및 선택 바인딩 활용
+Table	@astryxdesign/core/Table	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	List·Section·Table의 셀 재사용과 접근성 탐색 활용
+TableBody	@astryxdesign/core/Table	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Table의 열과 행 선택 모델에 종속
+TableCell	@astryxdesign/core/Table	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Table의 열과 행 선택 모델에 종속
+TableFooter	@astryxdesign/core/Table	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Table의 열과 행 선택 모델에 종속
+TableHeader	@astryxdesign/core/Table	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Table의 열과 행 선택 모델에 종속
+TableHeaderCell	@astryxdesign/core/Table	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Table의 열과 행 선택 모델에 종속
+TableRow	@astryxdesign/core/Table	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Table의 열과 행 선택 모델에 종속
+TableSelectionToolbar	@astryxdesign/core/Table	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	상위 Table의 열과 행 선택 모델에 종속
+TabList	@astryxdesign/core/TabList	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	TabView의 탭과 페이지 전환 및 선택 바인딩 활용
+TabMenu	@astryxdesign/core/TabList	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	TabView의 탭과 페이지 전환 및 선택 바인딩 활용
+Text	@astryxdesign/core/Text	packages/native/apple/Sources/Astryx/Text/Text.swift	packages/native/apple/Sources/AstryxNative/Generated/Text.swift	yes	-	P1	실기기 VoiceOver·웹 시각 비교	sample.Text	-	-
+TextArea	@astryxdesign/core/TextArea	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	숫자 포맷 TextField 및 TextEditor로 키보드와 포커스 처리
+TextInput	@astryxdesign/core/TextInput	packages/native/apple/Sources/Astryx/TextInput/TextInput.swift	packages/native/apple/Sources/AstryxNative/Generated/TextInput.swift	yes	docs/specs/components/TextInput/TextInput.swift.spec.md	P1	실기기 VoiceOver·웹 시각 비교	sample.TextInput	-	-
+Theme	@astryxdesign/core/theme	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	SwiftUI 환경의 locale과 기존 astryxTheme로 하위 화면 설정 전파
+Thumbnail	@astryxdesign/core/Thumbnail	packages/native/apple/Sources/Astryx/Thumbnail/Thumbnail.swift	packages/native/apple/Sources/AstryxNative/Generated/Thumbnail.swift	yes	docs/specs/components/Thumbnail/Thumbnail.swift.spec.md	P1	실기기 VoiceOver·웹 시각 비교	sample.Thumbnail	-	-
+TimeInput	@astryxdesign/core/TimeInput	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	DatePicker 조합으로 로케일과 날짜 범위 제한 처리
+Timer	@astryxdesign/core/Timer	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	Picker·Slider·ProgressView·시간 Text로 값 변경과 시스템 동작 처리
+Timestamp	@astryxdesign/core/Timestamp	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	본문의 인용·코드·시간 표기 서체와 여백 적용
+Toast	@astryxdesign/core/Toast	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	빈 화면·로딩·상태 피드백의 색상과 모션 규칙 통일
+ToggleButton	@astryxdesign/core/ToggleButton	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	인접 조작부의 크기·테두리·선택 토큰 공유
+ToggleButtonGroup	@astryxdesign/core/ToggleButton	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	인접 조작부의 크기·테두리·선택 토큰 공유
+Token	@astryxdesign/core/Token	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	복수 값 입력의 검색 결과와 선택 토큰 동기화 필요
+Tokenizer	@astryxdesign/core/Tokenizer	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	복수 값 입력의 검색 결과와 선택 토큰 동기화 필요
+Toolbar	@astryxdesign/core/Toolbar	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	toolbar·help·접근성 수정자로 플랫폼별 보조 정보 처리
+Tooltip	@astryxdesign/core/Tooltip	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	toolbar·help·접근성 수정자로 플랫폼별 보조 정보 처리
+TopNav	@astryxdesign/core/TopNav	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	포인터·넓은 화면 중심 패턴으로 iPad 전용 수요 확인 후 결정
+TopNavHeading	@astryxdesign/core/TopNav	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	웹 상단 탐색의 하위 슬롯으로 독립 사용처 없음
+TopNavItem	@astryxdesign/core/TopNav	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	웹 상단 탐색의 하위 슬롯으로 독립 사용처 없음
+TopNavMegaMenu	@astryxdesign/core/TopNav	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	웹 상단 탐색의 하위 슬롯으로 독립 사용처 없음
+TopNavMegaMenuFeaturedCard	@astryxdesign/core/TopNav	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	웹 상단 탐색의 하위 슬롯으로 독립 사용처 없음
+TopNavMegaMenuItem	@astryxdesign/core/TopNav	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	웹 상단 탐색의 하위 슬롯으로 독립 사용처 없음
+TopNavMenu	@astryxdesign/core/TopNav	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	웹 상단 탐색의 하위 슬롯으로 독립 사용처 없음
+TransferList	@astryxdesign/core/TransferList	-	-	no	-	P5	앱 수요 확정 후 재검토	-	보류	페이지 요청 및 양쪽 목록 간 이동이 필요한 업무 화면 미정
+TransferListSelector	@astryxdesign/core/TransferList	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	이동 목록의 항목 선택 상태를 부모와 공유
+TreeList	@astryxdesign/core/TreeList	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	DisclosureGroup·OutlineGroup으로 계층별 펼침 상태 관리
+Typeahead	@astryxdesign/core/Typeahead	-	-	no	-	P5	사용 화면·상태 계약 설계	-	직접 구현	복수 값 입력의 검색 결과와 선택 토큰 동기화 필요
+TypeaheadItem	@astryxdesign/core/Typeahead	-	-	no	-	P5	상위 컴포넌트와 함께 검토	-	내부 보조 기능	검색 제어와 옵션 행을 선택 컴포넌트 내부에서 관리
+VisuallyHidden	@astryxdesign/core/VisuallyHidden	-	-	no	-	P5	기본 API 대응 검증	-	시스템 조합	toolbar·help·접근성 수정자로 플랫폼별 보조 정보 처리
+VStack	@astryxdesign/core/VStack	packages/native/apple/Sources/Astryx/VStack/VStack.swift	packages/native/apple/Sources/AstryxNative/Generated/VStack.swift	yes	-	P4	실기기 VoiceOver·웹 시각 비교	sample.VStack	-	-

@@ -139,7 +139,7 @@ public struct Item<Marker: View, StartContent: View, EndContent: View>: View {
   /// The row's drawing; a tappable row is at least `minHeight` tall. A static
   /// row paints its own fill; a link or button row's style paints it.
   private func row(minHeight: CGFloat?, paintsFill: Bool) -> some View {
-    HStack(alignment: rowAlignment, spacing: astryx.tokens.space.s2) {
+    SwiftUI.HStack(alignment: rowAlignment, spacing: astryx.tokens.space.s2) {
       markerSlot
       // A list's treatment is for this row only, not for rows nested in its slots.
       slot(startContent.modifier(ItemSlotOutsideList()))
@@ -228,12 +228,12 @@ public struct Item<Marker: View, StartContent: View, EndContent: View>: View {
     // Inline only with a description, as core's: a label alone keeps its
     // width limit and truncates.
     if (props.layout ?? .stacked) == .inline, description != nil {
-      HStack(alignment: .firstTextBaseline, spacing: astryx.tokens.space.s1) {
+      SwiftUI.HStack(alignment: .firstTextBaseline, spacing: astryx.tokens.space.s1) {
         label.fixedSize(horizontal: true, vertical: false)
         description
       }
     } else {
-      VStack(alignment: .leading, spacing: 0) {
+      SwiftUI.VStack(alignment: .leading, spacing: 0) {
         label
         description
       }

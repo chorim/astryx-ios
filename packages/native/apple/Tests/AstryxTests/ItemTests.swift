@@ -239,7 +239,7 @@ import Testing
 @MainActor
 @Test func aHiddenItemDrawsNothing() {
   let hidden = Pixels(
-    HStack(spacing: 0) {
+    SwiftUI.HStack(spacing: 0) {
       Color.clear.frame(width: 1, height: 1)
       Item(ItemProps(label: "Ada", base: AstryxBaseProps(isHidden: true)))
     }.fixedSize()

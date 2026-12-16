@@ -180,7 +180,7 @@ import AppKit
 @MainActor
 @Test func aHiddenIconDrawsNothing() {
   let hidden = Pixels(
-    HStack(spacing: 0) {
+    SwiftUI.HStack(spacing: 0) {
       Color.clear.frame(width: 1, height: 1)
       Icon(IconProps(icon: .stop, base: AstryxBaseProps(isHidden: true)))
     }.fixedSize()

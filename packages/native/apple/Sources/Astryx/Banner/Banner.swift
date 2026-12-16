@@ -48,7 +48,7 @@ public struct Banner: View {
   }
 
   public var body: some View {
-    HStack(alignment: .firstTextBaseline, spacing: astryx.tokens.space.s2) {
+    SwiftUI.HStack(alignment: .firstTextBaseline, spacing: astryx.tokens.space.s2) {
       if let icon = astryx.icon(status.iconName) {
         // Sized with the title so it grows with Dynamic Type.
         icon.sized(astryx.tokens.font.body.size * astryx.textScale)
@@ -56,7 +56,7 @@ public struct Banner: View {
           .foregroundStyle(status.iconColor(astryx.tokens.color))
           .accessibilityHidden(true)
       }
-      VStack(alignment: .leading, spacing: astryx.tokens.space.s1) {
+      SwiftUI.VStack(alignment: .leading, spacing: astryx.tokens.space.s1) {
         Text(title, weight: .semibold)
         if let description {
           Text(description, color: .secondary)

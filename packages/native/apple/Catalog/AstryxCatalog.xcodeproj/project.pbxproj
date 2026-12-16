@@ -1,0 +1,297 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		000000000000000000000004 = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "..";
+		};
+		000000000000000000000005 = {
+			isa = XCSwiftPackageProductDependency;
+			package = 000000000000000000000004;
+			productName = Astryx;
+		};
+		000000000000000000000006 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Catalog.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000007 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Examples.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000008 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Login.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000009 = {
+			isa = PBXGroup;
+			path = App;
+			children = (000000000000000000000006, 000000000000000000000007, 000000000000000000000008);
+			sourceTree = "<group>";
+		};
+		00000000000000000000000A = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "AstryxCatalog.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		00000000000000000000000B = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "is.byeon.AstryxCatalog";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Astryx;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			};
+		};
+		00000000000000000000000C = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "is.byeon.AstryxCatalog";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Astryx;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			};
+		};
+		00000000000000000000000D = {
+			isa = XCConfigurationList;
+			buildConfigurations = (00000000000000000000000B, 00000000000000000000000C);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000E = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000006;
+		};
+		00000000000000000000000F = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000007;
+		};
+		000000000000000000000010 = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000008;
+		};
+		000000000000000000000011 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (00000000000000000000000E, 00000000000000000000000F, 000000000000000000000010);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000012 = {
+			isa = PBXBuildFile;
+			productRef = 000000000000000000000005;
+		};
+		000000000000000000000013 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000012);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000014 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000002 = {
+			isa = PBXNativeTarget;
+			name = AstryxCatalog;
+			productName = AstryxCatalog;
+			productReference = 00000000000000000000000A;
+			productType = "com.apple.product-type.application";
+			buildConfigurationList = 00000000000000000000000D;
+			buildPhases = (000000000000000000000011, 000000000000000000000013, 000000000000000000000014);
+			buildRules = ();
+			dependencies = ();
+			packageProductDependencies = (000000000000000000000005);
+		};
+		000000000000000000000015 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "CatalogTests.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000016 = {
+			isa = PBXGroup;
+			path = UITests;
+			children = (000000000000000000000015);
+			sourceTree = "<group>";
+		};
+		000000000000000000000017 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "AstryxCatalogUITests.xctest";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		000000000000000000000018 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "is.byeon.AstryxCatalogUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_STYLE = Automatic;
+				TEST_TARGET_NAME = AstryxCatalog;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			};
+		};
+		000000000000000000000019 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "is.byeon.AstryxCatalogUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_STYLE = Automatic;
+				TEST_TARGET_NAME = AstryxCatalog;
+			};
+		};
+		00000000000000000000001A = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000018, 000000000000000000000019);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000001B = {
+			isa = PBXBuildFile;
+			fileRef = 000000000000000000000015;
+		};
+		00000000000000000000001C = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (00000000000000000000001B);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001D = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001E = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001F = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000001;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000002;
+			remoteInfo = AstryxCatalog;
+		};
+		000000000000000000000020 = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000002;
+			targetProxy = 00000000000000000000001F;
+		};
+		000000000000000000000003 = {
+			isa = PBXNativeTarget;
+			name = AstryxCatalogUITests;
+			productName = AstryxCatalogUITests;
+			productReference = 000000000000000000000017;
+			productType = "com.apple.product-type.bundle.ui-testing";
+			buildConfigurationList = 00000000000000000000001A;
+			buildPhases = (00000000000000000000001C, 00000000000000000000001D, 00000000000000000000001E);
+			buildRules = ();
+			dependencies = (000000000000000000000020);
+			packageProductDependencies = ();
+		};
+		000000000000000000000021 = {
+			isa = PBXGroup;
+			children = (00000000000000000000000A, 000000000000000000000017);
+			sourceTree = "<group>";
+			name = Products;
+		};
+		000000000000000000000022 = {
+			isa = XCBuildConfiguration;
+			name = Debug;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SWIFT_VERSION = "6.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = 1;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			};
+		};
+		000000000000000000000023 = {
+			isa = XCBuildConfiguration;
+			name = Release;
+			buildSettings = {
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SWIFT_VERSION = "6.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				MARKETING_VERSION = "1.0";
+				CURRENT_PROJECT_VERSION = 1;
+				CLANG_ENABLE_MODULES = YES;
+			};
+		};
+		000000000000000000000024 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000022, 000000000000000000000023);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000025 = {
+			isa = PBXGroup;
+			children = (000000000000000000000009, 000000000000000000000016, 000000000000000000000021);
+			sourceTree = "<group>";
+		};
+		000000000000000000000001 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				TargetAttributes = {
+					000000000000000000000003 = {
+						TestTargetID = 000000000000000000000002;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000024;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ko;
+			knownRegions = (ko, en, Base);
+			hasScannedForEncodings = 0;
+			mainGroup = 000000000000000000000025;
+			productRefGroup = 000000000000000000000021;
+			packageReferences = (000000000000000000000004);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (000000000000000000000002, 000000000000000000000003);
+		};
+	};
+	rootObject = 000000000000000000000001;
+}
